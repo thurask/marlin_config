@@ -4257,8 +4257,8 @@
 /**
  * Support for MeatPack G-code compression (https://github.com/scottmudge/OctoPrint-MeatPack)
  */
-//#define MEATPACK_ON_SERIAL_PORT_1 // SKR3 WiFi (3) or TFT (-1) CUSTOMIZED_EDITED
-#define MEATPACK_ON_SERIAL_PORT_2 // SKR3 USB CUSTOMIZED_EDITED
+#define MEATPACK_ON_SERIAL_PORT_1 // SKR3 USB CUSTOMIZED_EDITED
+//#define MEATPACK_ON_SERIAL_PORT_2 // SKR3 TFT CUSTOMIZED_EDITED
 
 //#define GCODE_CASE_INSENSITIVE  // Accept G-code sent to the firmware in lowercase
 
@@ -4703,7 +4703,7 @@
  * WIFISUPPORT covers both an add-on WiFi module wired to the controller and
  * Marlin's own WiFi on an ESP32 build. ESP3D_WIFISUPPORT is ESP32 only.
  */
-//#define WIFISUPPORT         // Marlin embedded WiFi management. Not needed for simple WiFi serial port.
+#define WIFISUPPORT           // Marlin embedded WiFi management. Not needed for simple WiFi serial port. // CUSTOMIZED_EDITED
 //#define ESP3D_WIFISUPPORT   // ESP3D Library WiFi management (https://github.com/luc-github/ESP3DLib)
 
 #if ANY(WIFISUPPORT, ESP3D_WIFISUPPORT)
@@ -4721,7 +4721,7 @@
    * https://github.com/ellensp/MKS-WIFI. Copy 'MksWifi.bin' to the SD card.
    * It is flashed to the module at startup, or with 'M587 U'.
    */
-  //#define MKS_WIFI_MODULE
+  #define MKS_WIFI_MODULE // BTT ESP32U, set the network with M587 // CUSTOMIZED_EDITED
 
   #if ENABLED(MKS_WIFI_MODULE)
     /**
